@@ -64,7 +64,7 @@ Below is a full demo app built with InstantDB, Next.js, and TailwindCSS with the
 - Initiailizes a connection to InstantDB
 - Defines schema for the app
 - Authentication with magic codes
-- Reads and writes data via `db.useQuery` and `db.transact`
+- Reads and writes data via `db.useSuspenseQuery` and `db.transact`
 - Ephemeral features like who's online and shout
 - File uploads for avatars
 
@@ -255,7 +255,7 @@ function addShout({
 function useProfile() {
   // CRITICAL: useUser can only be used inside a db.SignedIn component
   const user = db.useUser();
-  const { data, isLoading, error } = db.useQuery({
+  const { data, isLoading, error } = db.useSuspenseQuery({
     profiles: {
       $: { where: { 'user.id': user.id } },
       avatar: {},
@@ -276,7 +276,7 @@ function useRequiredProfile() {
 }
 
 function usePosts(pageNumber: number, pageSize: number) {
-  const { isLoading, error, data } = db.useQuery({
+  const { isLoading, error, data } = db.useSuspenseQuery({
     posts: {
       $: {
         order: { createdAt: 'desc' },

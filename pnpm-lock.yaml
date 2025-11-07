@@ -6,11 +6,11 @@ settings:
 
 dependencies:
   '@instantdb/admin':
-    specifier: latest
-    version: 0.22.47
+    specifier: 0.22.47-experimental.drewh-ssr.19117345909.1
+    version: 0.22.47-experimental.drewh-ssr.19117345909.1
   '@instantdb/react':
-    specifier: latest
-    version: 0.22.47(react@19.1.0)
+    specifier: 0.22.47-experimental.drewh-ssr.19117345909.1
+    version: 0.22.47-experimental.drewh-ssr.19117345909.1(react@19.1.0)
   next:
     specifier: 15.4.6
     version: 15.4.6(react-dom@19.1.0)(react@19.1.0)
@@ -271,46 +271,46 @@ packages:
     dev: false
     optional: true
 
-  /@instantdb/admin@0.22.47:
-    resolution: {integrity: sha512-D/p4VXQKToLrzyt07ZmGZfNBsO1unIYX4/+zCjzmE+dwIc5hMJ4t93UOLxkjsm3X/MtQXdzlemne+GoJxp2HCg==}
+  /@instantdb/admin@0.22.47-experimental.drewh-ssr.19117345909.1:
+    resolution: {integrity: sha512-hnG3xdx7hD4QBkOdWql9HVs3qTJhQ0oFJLqxQswFi9WdjLdQ0VVDvmCsh0s9SAaCtf+H9bSyzGPjlYcUh57wpA==}
     dependencies:
-      '@instantdb/core': 0.22.47
-      '@instantdb/version': 0.22.47
+      '@instantdb/core': 0.22.47-experimental.drewh-ssr.19117345909.1
+      '@instantdb/version': 0.22.47-experimental.drewh-ssr.19117345909.1
       eventsource: 4.0.0
     dev: false
 
-  /@instantdb/core@0.22.47:
-    resolution: {integrity: sha512-EE3+EMP1AJBJqK9aPsQMaX7uRln7hUTkVVJ1FYxPvKWsOgRrYTyLroudnd3wT/2N4MoXlITqAyboEY5miGiarw==}
+  /@instantdb/core@0.22.47-experimental.drewh-ssr.19117345909.1:
+    resolution: {integrity: sha512-QxI/7QuBeqhAApKZt5K4U9TTwfBgq6tBsCpFMuHHNnAGTlGxLjz4ElAroeFgWpWqF0CDOwquak/Wbz6FYQvIBA==}
     dependencies:
-      '@instantdb/version': 0.22.47
+      '@instantdb/version': 0.22.47-experimental.drewh-ssr.19117345909.1
       mutative: 1.3.0
       uuid: 11.1.0
     dev: false
 
-  /@instantdb/react-common@0.22.47(react@19.1.0):
-    resolution: {integrity: sha512-y19tVIDOm/GxVlI+I0tT+kPie6HFNsoUt3TnJs27+xMLHVwt/KNr7cPZPn0wrE/8N4wXZP5MYWt2fTap8X9xyg==}
+  /@instantdb/react-common@0.22.47-experimental.drewh-ssr.19117345909.1(react@19.1.0):
+    resolution: {integrity: sha512-2EJDHCKQBtBWzDbvoQXX3NHviuGwgD/CO0aH1uEiGwID+jVSW5DBIQnJ4Kk77KRN3kAorKcbcx9JRaBxGp7S0w==}
     peerDependencies:
       react: '>=16'
     dependencies:
-      '@instantdb/core': 0.22.47
-      '@instantdb/version': 0.22.47
+      '@instantdb/core': 0.22.47-experimental.drewh-ssr.19117345909.1
+      '@instantdb/version': 0.22.47-experimental.drewh-ssr.19117345909.1
       react: 19.1.0
     dev: false
 
-  /@instantdb/react@0.22.47(react@19.1.0):
-    resolution: {integrity: sha512-752L3NijqYt6hDnkRWJIW24ZAtbQLpszl0D0ly+f+3W9e88Fq+cNMhfXaC+1lsfr1XBr3dIASXYqn3nBpXv7vQ==}
+  /@instantdb/react@0.22.47-experimental.drewh-ssr.19117345909.1(react@19.1.0):
+    resolution: {integrity: sha512-ERL7/3Oh7ozlIbyU0LfbvhVFPHz/zr/BE1VYEj6Tr6DBUXv8q6DDS/KXr/rwmT0Sa+UOgIp/VjgxSgYPi8ZpSw==}
     peerDependencies:
       react: '>=16'
     dependencies:
-      '@instantdb/core': 0.22.47
-      '@instantdb/react-common': 0.22.47(react@19.1.0)
-      '@instantdb/version': 0.22.47
+      '@instantdb/core': 0.22.47-experimental.drewh-ssr.19117345909.1
+      '@instantdb/react-common': 0.22.47-experimental.drewh-ssr.19117345909.1(react@19.1.0)
+      '@instantdb/version': 0.22.47-experimental.drewh-ssr.19117345909.1
       eventsource: 4.0.0
       react: 19.1.0
     dev: false
 
-  /@instantdb/version@0.22.47:
-    resolution: {integrity: sha512-JOF8u860y2jnWS9UYa8IHZa9sWkdf3EMyF1mybK4jt99n0lAMUQGV9LH9zFc7pJGybrTwcz4Oh7+UE8rx/V9tQ==}
+  /@instantdb/version@0.22.47-experimental.drewh-ssr.19117345909.1:
+    resolution: {integrity: sha512-tiKJC5gcvWF29q7lElpav3j2rRAp1BuXbzKksz/SwypTOxALsJIkEikFtGL1ReiTRlqJrVGANwrbfw9S8Ieq9Q==}
     dev: false
 
   /@jridgewell/gen-mapping@0.3.13:
